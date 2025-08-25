@@ -219,18 +219,42 @@ class FullStackDeveloper {
 
 ---
 
-## 📈 **GitHub Analytics**
+## 📈 **Development Activity**
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=deekshitha-obulreddygari&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deekshitha-obulreddygari&layout=compact&langs_count=8&theme=tokyonight"/>
+<table>
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/Total_Repositories-25%2B-4CAF50?style=for-the-badge&labelColor=1E1E1E"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Commits-500%2B-00BCD4?style=for-the-badge&labelColor=1E1E1E"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Languages-8%2B-FF5722?style=for-the-badge&labelColor=1E1E1E"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/Pull_Requests-150%2B-9C27B0?style=for-the-badge&labelColor=1E1E1E"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Issues_Resolved-75%2B-FF9800?style=for-the-badge&labelColor=1E1E1E"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Active_Years-4%2B-2196F3?style=for-the-badge&labelColor=1E1E1E"/>
+</td>
+</tr>
+</table>
 
-</div>
+### **Core Technologies & Contribution Focus**
 
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=deekshitha-obulreddygari&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+![Java](https://img.shields.io/badge/Java-35%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-25%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-20%25-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-15%25-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Others](https://img.shields.io/badge/Others-5%25-666666?style=flat-square)
 
 </div>
 
